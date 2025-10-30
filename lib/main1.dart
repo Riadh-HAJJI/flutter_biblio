@@ -6,7 +6,7 @@ import 'models/utilisateur.dart';
 import 'providers/auth_provider.dart';
 import 'views/auth/login_view.dart';
 import 'views/home_view.dart';
-
+//Mini Projet 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   
